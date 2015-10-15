@@ -41,5 +41,6 @@ Set programmableOnce to true to forbid outputs from being re-used as the input.
 **Refinery** (mods.buildcraft.Refinery)
 
     Refinery.addRecipe(<output>, energyPerMB, ticksPerMB, <input1>, {<input2>});
+    Refinery.removeRecipe(<output>)
 
 Yes, the refinery has two tanks! You can use that to combine liquids.
