@@ -7,3 +7,10 @@ BuildCraft Compat (1.12.2 *only*, 7.99.23 and later) includes support for CraftT
     AssemblyTable.removeByName(recipeId);
 
 ***
+
+``Combustion Engine`` (mods.buildcraft.CombustionEngine)
+
+    CombustionEngine.addCleanFuel(<fluid_fuel>, powerPerTick, timePerBucket);
+    CombustionEngine.addDirtyFuel(<fluid_fuel>, powerPerTick, timePerBucket, <fluid_residue>);
+
+***
