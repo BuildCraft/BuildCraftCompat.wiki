@@ -4,6 +4,6 @@ BuildCraft Compat (1.12.2 *only*, 7.99.23 and later) includes support for CraftT
 
     AssemblyTable.addRecipe(<output>, powerCostInMj, [<input1>, <input2>, ...]);
     AssemblyTable.addRecipe(name, <output>, powerCostInMj, [<input1>, <input2>, ...]);
-    AssemblyTable.remove(recipeId);
+    AssemblyTable.removeByName(recipeId);
 
 ***
